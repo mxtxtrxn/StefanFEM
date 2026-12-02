@@ -1,0 +1,2 @@
+add_executable(stefan_info stefan_info.cpp)
+target_link_libraries(stefan_info PRIVATE stefan_core)
