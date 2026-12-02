@@ -9,6 +9,8 @@ implicit time integration, nonlinear Newton solves, and a verification harness.
 Eigen is used only for linear algebra primitives; the finite element, time
 integration, and verification machinery are part of this repository.
 
+**Repository:** https://github.com/mxtxtrxn/StefanFEM
+
 ## Problem
 
 Heat conduction becomes numerically delicate when material properties depend on
