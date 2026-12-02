@@ -64,8 +64,9 @@ Deliverables:
 - 1D Neumann Stefan analytical benchmark implementation, with its own unit
   tests.
 - Global energy balance diagnostic.
-- 2D phase-change demonstration case (synthetic, qualitative check only until a
-  2D reference is selected).
+- 2D planar-front phase-change case checked against the 1D Neumann reference
+  (same material properties, insulated lateral boundaries, profile compared
+  along the normal direction), with tolerance fixed in test.
 
 Exit criteria: V5, V6.
 

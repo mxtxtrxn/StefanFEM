@@ -26,7 +26,7 @@ the test that enforces them before the milestone is claimed.
 | V2 | Steady MMS, constant and nonlinear `k(T)` | Manufactured solution | L2/H1 rate within 5% of theoretical order | M1, M2, M5 |
 | V3 | Smooth transient MMS | Manufactured solution | BE order ~1; BDF2/CN order ~2; rate band fixed in test | M3 |
 | V4 | Nonlinear tangent | Finite difference of residual | 1e-6 relative, or value fixed in test | M2 |
-| V5 | Neumann Stefan benchmark | Classical analytical solution (source cited in test) | front and profile error fixed in test after reference validation | M4, M7 |
+| V5 | Neumann Stefan benchmark (1D and 2D planar front) | Classical analytical solution (source cited in test) | front and profile error fixed in test after reference validation; 2D planar-front case checked against 1D reference | M4, M7 |
 | V6 | Energy balance | Integrated source/boundary/enthalpy | relative imbalance under tolerance fixed in test | M4, M7 |
 | V7 | Large scalar case | Measured on target desktop | 500k scalar DOF, time and peak RSS reported; deterministic hash | M6, M7 |
 
